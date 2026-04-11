@@ -3,10 +3,116 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Ovenly</title>
-    <link href="style.css" rel="stylesheet" />
+    <title>Ovenly | Home</title>
+    <meta
+      name="description"
+      content="Ovenly is a modern bakery catalogue website featuring artisan breads, cakes, and pastries."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/global.css" />
+    <link rel="stylesheet" href="styles/home.css" />
+    <script src="scripts/main.js" defer></script>
   </head>
   <body>
-    <script src="script.js" defer></script>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="index.html" aria-label="Ovenly home">
+          <span class="logo-mark">OV</span>
+          <span class="logo-text">Ovenly</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          Menu
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <a class="active" href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="menu.html">Menu</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" data-reveal>
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Baked Fresh Every Morning</p>
+            <h1>Warm pastries, artisan bread, and celebration cakes.</h1>
+            <p class="hero-copy">
+              Welcome to Ovenly, your neighborhood bakery with handcrafted favorites made from quality ingredients and served with comfort in every bite.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="menu.html">Browse Menu</a>
+              <a class="btn btn-secondary" href="about.html">Our Story</a>
+            </div>
+          </div>
+          <div class="hero-panel" aria-hidden="true">
+            <div class="hero-badge">Since 2018</div>
+            <h2>Featured Today</h2>
+            <ul>
+              <li>Sourdough Country Loaf</li>
+              <li>Caramel Almond Tart</li>
+              <li>Classic Butter Croissant</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="featured" data-reveal>
+        <div class="container">
+          <h2>Best Sellers</h2>
+          <div class="card-grid">
+            <article class="feature-card">
+              <div class="image-chip">Bread</div>
+              <h3>Rustic Sourdough</h3>
+              <p>Crisp crust, airy crumb, naturally fermented for full flavor.</p>
+              <span>$6.50</span>
+            </article>
+            <article class="feature-card">
+              <div class="image-chip">Cake</div>
+              <h3>Chocolate Velvet Slice</h3>
+              <p>Rich cocoa sponge layered with silky cream and ganache.</p>
+              <span>$5.00</span>
+            </article>
+            <article class="feature-card">
+              <div class="image-chip">Pastry</div>
+              <h3>Honey Butter Danish</h3>
+              <p>Flaky laminated dough with honey glaze and whipped butter.</p>
+              <span>$4.25</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="values" data-reveal>
+        <div class="container value-grid">
+          <article>
+            <h3>Premium Ingredients</h3>
+            <p>We source real butter, quality flour, and seasonal fillings for bakery goods that taste honest and fresh.</p>
+          </article>
+          <article>
+            <h3>Small Batch Craft</h3>
+            <p>Every product is prepared in small batches to keep texture, aroma, and quality at their best all day.</p>
+          </article>
+          <article>
+            <h3>Community Focus</h3>
+            <p>Ovenly is built around warm service, local partnerships, and a menu that feels familiar yet exciting.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p>Ovenly Bakery</p>
+        <p>Open daily 07:00 - 20:00</p>
+        <p>&copy; <span class="js-year"></span> Ovenly. All rights reserved.</p>
+      </div>
+    </footer>
   </body>
 </html>

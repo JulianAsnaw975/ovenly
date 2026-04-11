@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ovenly | Contact</title>
+    <meta
+      name="description"
+      content="Contact Ovenly for orders, visit information, and business inquiries."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/global.css" />
+    <link rel="stylesheet" href="styles/contact.css" />
+    <script src="scripts/main.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="index.html" aria-label="Ovenly home">
+          <span class="logo-mark">OV</span>
+          <span class="logo-text">Ovenly</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          Menu
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="menu.html">Menu</a>
+          <a class="active" href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="contact-hero" data-reveal>
+        <div class="container">
+          <p class="eyebrow">Get in Touch</p>
+          <h1>We are ready to bake for your next moment.</h1>
+          <p>
+            Visit our bakery, call for daily menu updates, or send a message for
+            special orders.
+          </p>
+        </div>
+      </section>
+
+      <section class="contact-layout" data-reveal>
+        <div class="container contact-grid">
+          <article class="contact-info">
+            <h2>Visit Ovenly</h2>
+            <ul>
+              <li>
+                <strong>Address:</strong> Jl. Bakery Avenue No. 17, Tangerang
+              </li>
+              <li><strong>Phone:</strong> +62 812-3456-7890</li>
+              <li><strong>Email:</strong> hello@ovenlybakery.com</li>
+              <li><strong>Hours:</strong> Daily, 07:00 - 20:00</li>
+            </ul>
+            <div class="map-placeholder" aria-label="Map placeholder">
+              Bakery Location Map
+            </div>
+          </article>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <h2>Send a Message</h2>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required />
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button class="btn btn-primary" type="submit">Submit</button>
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p>Ovenly Bakery</p>
+        <p>Open daily 07:00 - 20:00</p>
+        <p>&copy; <span class="js-year"></span> Ovenly. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

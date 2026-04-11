@@ -1,0 +1,50 @@
+[
+  {
+    "id": "bread-1",
+    "category": "bread",
+    "name": "Sourdough Country Loaf",
+    "shortDescription": "Naturally fermented loaf with a crisp crust and open crumb.",
+    "description": "Naturally fermented loaf with deep flavor, crisp crust, and soft open crumb.",
+    "price": "$6.50"
+  },
+  {
+    "id": "bread-2",
+    "category": "bread",
+    "name": "Milk Brioche",
+    "shortDescription": "Soft and buttery enriched bread with a golden finish.",
+    "description": "Soft and buttery brioche loaf, ideal for toast and breakfast sandwiches.",
+    "price": "$5.80"
+  },
+  {
+    "id": "cake-1",
+    "category": "cake",
+    "name": "Chocolate Velvet Slice",
+    "shortDescription": "Rich cocoa layers balanced with silky cream and ganache.",
+    "description": "Moist cocoa sponge layered with smooth cream and glossy dark chocolate ganache.",
+    "price": "$5.00"
+  },
+  {
+    "id": "cake-2",
+    "category": "cake",
+    "name": "Strawberry Chantilly",
+    "shortDescription": "Light sponge cake layered with berries and fresh cream.",
+    "description": "Vanilla sponge, fresh strawberries, and light whipped chantilly cream.",
+    "price": "$5.40"
+  },
+  {
+    "id": "pastry-1",
+    "category": "pastry",
+    "name": "Butter Croissant",
+    "shortDescription": "Flaky laminated pastry baked until deeply golden.",
+    "description": "Classic laminated pastry with flaky layers, deep butter aroma, and tender center.",
+    "price": "$3.80"
+  },
+  {
+    "id": "pastry-2",
+    "category": "pastry",
+    "name": "Caramel Almond Tart",
+    "shortDescription": "Tart shell with caramel cream and toasted almond flakes.",
+    "description": "Crunchy tart shell filled with caramel cream and toasted almond flakes.",
+    "price": "$4.60"
+  }
+]

@@ -1,0 +1,243 @@
+:root {
+  --primary: #c97a40;
+  --secondary: #f5e6d3;
+  --accent: #e8b07d;
+  --dark: #3e2c23;
+  --neutral: #ffffff;
+  --muted: #7a6458;
+  --surface: #fff9f2;
+  --radius: 14px;
+  --shadow: 0 14px 28px rgba(62, 44, 35, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--dark);
+  font-family: 'Poppins', sans-serif;
+  background:
+    radial-gradient(
+      circle at 10% 5%,
+      rgba(233, 173, 123, 0.26),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 88% 12%,
+      rgba(201, 122, 64, 0.19),
+      transparent 22%
+    ),
+    linear-gradient(180deg, #fffefc 0%, #fff8ef 45%, #fffdf8 100%);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0;
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 249, 242, 0.92);
+  border-bottom: 1px solid rgba(201, 122, 64, 0.2);
+}
+
+.nav-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 72px;
+  gap: 16px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-mark {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: linear-gradient(140deg, var(--primary), var(--accent));
+  color: var(--neutral);
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+.logo-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.site-nav a {
+  padding: 8px 14px;
+  border-radius: 999px;
+  color: var(--muted);
+  font-weight: 500;
+  transition: all 240ms ease;
+}
+
+.site-nav a:hover,
+.site-nav a.active {
+  background: var(--secondary);
+  color: var(--dark);
+}
+
+.nav-toggle {
+  display: none;
+  border: 0;
+  background: var(--secondary);
+  color: var(--dark);
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-family: inherit;
+  font-weight: 600;
+}
+
+main section {
+  padding: 56px 0;
+}
+
+.eyebrow {
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--primary);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 11px 18px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  font-weight: 600;
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease,
+    background 220ms ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), #d68d52);
+  color: var(--neutral);
+  box-shadow: 0 10px 20px rgba(201, 122, 64, 0.3);
+}
+
+.btn-secondary {
+  background: transparent;
+  border-color: rgba(201, 122, 64, 0.45);
+  color: var(--dark);
+}
+
+.site-footer {
+  margin-top: 40px;
+  padding: 24px 0;
+  background: #fff3e5;
+  border-top: 1px solid rgba(201, 122, 64, 0.22);
+}
+
+.footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 320ms ease,
+    transform 320ms ease;
+}
+
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 780px) {
+  .nav-toggle {
+    display: inline-block;
+  }
+
+  .site-nav {
+    position: absolute;
+    right: 4%;
+    top: 80px;
+    display: grid;
+    min-width: 180px;
+    padding: 10px;
+    border: 1px solid rgba(201, 122, 64, 0.23);
+    border-radius: 12px;
+    background: var(--neutral);
+    box-shadow: var(--shadow);
+    opacity: 0;
+    pointer-events: none;
+    transform: scale(0.96);
+    transform-origin: top right;
+    transition:
+      opacity 220ms ease,
+      transform 220ms ease;
+  }
+
+  .site-nav.open {
+    opacity: 1;
+    pointer-events: auto;
+    transform: scale(1);
+  }
+
+  .footer-row {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
