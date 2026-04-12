@@ -26,6 +26,7 @@
   },
   {
     "id": "cake-1",
+    "imageUrl":"https://images.unsplash.com/photo-1597083722160-c31d67d4af44?q=80&w=1216&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     "category": "cake",
     "name": "Chocolate Velvet Slice",
     "shortDescription": "Rich cocoa layers balanced with silky cream and ganache.",
@@ -34,6 +35,7 @@
   },
   {
     "id": "cake-2",
+    "imageUrl" :"https://images.unsplash.com/photo-1694169629167-7253d762e289?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     "category": "cake",
     "name": "Strawberry Chantilly",
     "shortDescription": "Light sponge cake layered with berries and fresh cream.",
@@ -42,6 +44,7 @@
   },
   {
     "id": "cake-3",
+    "imageUrl":"https://images.unsplash.com/photo-1774428755024-88024a28223c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     "category": "cake",
     "name": "Classic Tiramisu",
     "shortDescription": "A traditional Italian layered coffee-flavored dessert, dusted with cocoa.",
