@@ -34,7 +34,7 @@ function buildProductCard(product) {
       data-price="${product.price}"
       data-description="${product.description}"
     >
-      <div class="product-media ${product.category}">${getCategoryLabel(product.category)}</div>
+      <img src="${product.imageUrl}" alt="${product.name}" class="product-image" />
       <h3>${product.name}</h3>
       <p>${product.shortDescription}</p>
       <div class="product-bottom">

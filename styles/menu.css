@@ -38,6 +38,13 @@
   gap: 16px;
 }
 
+.product-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
 .menu-message {
   grid-column: 1 / -1;
   margin: 0;

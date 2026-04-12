@@ -1,6 +1,7 @@
 [
   {
     "id": "bread-1",
+    "imageUrl": "https://images.unsplash.com/photo-1597604391235-a7429b4b350c?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D", 
     "category": "bread",
     "name": "Sourdough Country Loaf",
     "shortDescription": "Naturally fermented loaf with a crisp crust and open crumb.",
@@ -16,12 +17,12 @@
     "price": "$5.80"
   },
   {
-  "id": "bread-3",
-  "category": "bread",
-  "name": "Rustic Multigrain Seeded Loaf",
-  "shortDescription": "Hearty sliced bread packed with wholesome seeds and grains.",
-  "description": "A freshly baked rustic loaf packed with nutrient-rich seeds and grains, pre-sliced for your convenience.",
-  "price": "$5.99"
+    "id": "bread-3",
+    "category": "bread",
+    "name": "Rustic Multigrain Seeded Loaf",
+    "shortDescription": "Hearty sliced bread packed with wholesome seeds and grains.",
+    "description": "A freshly baked rustic loaf packed with nutrient-rich seeds and grains, pre-sliced for your convenience.",
+    "price": "$5.99"
   },
   {
     "id": "cake-1",
@@ -40,12 +41,12 @@
     "price": "$5.40"
   },
   {
-  "id": "cake-3",
-  "category": "cake",
-  "name": "Classic Tiramisu",
-  "shortDescription": "A traditional Italian layered coffee-flavored dessert, dusted with cocoa.",
-  "description": "Authentic Italian dessert featuring layers of coffee-soaked ladyfingers, creamy mascarpone custard, and a dusting of premium cocoa powder.",
-  "price": "$11.59"
+    "id": "cake-3",
+    "category": "cake",
+    "name": "Classic Tiramisu",
+    "shortDescription": "A traditional Italian layered coffee-flavored dessert, dusted with cocoa.",
+    "description": "Authentic Italian dessert featuring layers of coffee-soaked ladyfingers, creamy mascarpone custard, and a dusting of premium cocoa powder.",
+    "price": "$11.59"
   },
   {
     "id": "pastry-1",
@@ -64,11 +65,11 @@
     "price": "$4.60"
   },
   {
-  "id": "pastry-3",
-  "category": "pastry",
-  "name": "Chocolate Puff Cannoli",
-  "shortDescription": "Delicate, flaky puff pastry rolls with a generous molten dark chocolate filling, dusted with powdered sugar.",
-  "description": "Flaky puff pastry rolls filled with rich molten dark chocolate ganache and lightly dusted with powdered sugar.",
-  "price": "$2.63"
+    "id": "pastry-3",
+    "category": "pastry",
+    "name": "Chocolate Puff Cannoli",
+    "shortDescription": "Delicate, flaky puff pastry rolls with a generous molten dark chocolate filling, dusted with powdered sugar.",
+    "description": "Flaky puff pastry rolls filled with rich molten dark chocolate ganache and lightly dusted with powdered sugar.",
+    "price": "$2.63"
   }
 ]
