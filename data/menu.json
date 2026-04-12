@@ -16,6 +16,14 @@
     "price": "$5.80"
   },
   {
+  "id": "bread-3",
+  "category": "bread",
+  "name": "Rustic Multigrain Seeded Loaf",
+  "shortDescription": "Hearty sliced bread packed with wholesome seeds and grains.",
+  "description": "A freshly baked rustic loaf packed with nutrient-rich seeds and grains, pre-sliced for your convenience.",
+  "price": "$5.99"
+  },
+  {
     "id": "cake-1",
     "category": "cake",
     "name": "Chocolate Velvet Slice",
@@ -32,6 +40,14 @@
     "price": "$5.40"
   },
   {
+  "id": "cake-3",
+  "category": "cake",
+  "name": "Classic Tiramisu",
+  "shortDescription": "A traditional Italian layered coffee-flavored dessert, dusted with cocoa.",
+  "description": "Authentic Italian dessert featuring layers of coffee-soaked ladyfingers, creamy mascarpone custard, and a dusting of premium cocoa powder.",
+  "price": "$11.59"
+  },
+  {
     "id": "pastry-1",
     "category": "pastry",
     "name": "Butter Croissant",
@@ -46,5 +62,13 @@
     "shortDescription": "Tart shell with caramel cream and toasted almond flakes.",
     "description": "Crunchy tart shell filled with caramel cream and toasted almond flakes.",
     "price": "$4.60"
+  },
+  {
+  "id": "pastry-3",
+  "category": "pastry",
+  "name": "Chocolate Puff Cannoli",
+  "shortDescription": "Delicate, flaky puff pastry rolls with a generous molten dark chocolate filling, dusted with powdered sugar.",
+  "description": "Flaky puff pastry rolls filled with rich molten dark chocolate ganache and lightly dusted with powdered sugar.",
+  "price": "$2.63"
   }
 ]
