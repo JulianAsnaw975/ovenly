@@ -44,6 +44,32 @@ if (yearNode) {
 
 const contactForm = document.querySelector('#contact-form');
 const formStatus = document.querySelector('#form-status');
+const cartCountNodes = document.querySelectorAll('.js-cart-count');
+
+function updateCartCount() {
+  if (cartCountNodes.length === 0) {
+    return;
+  }
+
+  let cart = [];
+
+  try {
+    const parsed = JSON.parse(localStorage.getItem('ovenly-cart') || '[]');
+    cart = Array.isArray(parsed) ? parsed : [];
+  } catch (error) {
+    cart = [];
+  }
+
+  const totalItems = cart.reduce((sum, item) => sum + Number(item.quantity || 0), 0);
+  cartCountNodes.forEach((node) => {
+    node.textContent = String(totalItems);
+  });
+}
+
+updateCartCount();
+
+window.addEventListener('storage', updateCartCount);
+window.addEventListener('cart-updated', updateCartCount);
 
 if (contactForm && formStatus) {
   contactForm.addEventListener('submit', (event) => {

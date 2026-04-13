@@ -17,6 +17,7 @@
     <link rel="stylesheet" href="styles/global.css" />
     <link rel="stylesheet" href="styles/home.css" />
     <script src="scripts/main.js" defer></script>
+    <script src="scripts/home.js" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -33,6 +34,11 @@
           <a href="about.html">About</a>
           <a href="menu.html">Menu</a>
           <a href="contact.html">Contact</a>
+          <a class="cart-link" href="cart.html" aria-label="View shopping cart">
+            <span class="cart-icon" aria-hidden="true">🛒</span>
+            <span>Cart</span>
+            <span class="cart-count js-cart-count">0</span>
+          </a>
         </nav>
       </div>
     </header>
@@ -51,40 +57,25 @@
               <a class="btn btn-secondary" href="about.html">Our Story</a>
             </div>
           </div>
-          <div class="hero-panel" aria-hidden="true">
-            <div class="hero-badge">Since 2018</div>
-            <h2>Featured Today</h2>
-            <ul>
-              <li>Sourdough Country Loaf</li>
-              <li>Caramel Almond Tart</li>
-              <li>Classic Butter Croissant</li>
-            </ul>
-          </div>
+          <figure class="hero-visual">
+            <img
+              class="hero-image"
+              src="https://images.unsplash.com/photo-1577595927087-dedbe84f0e4d?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Freshly baked pastries and bread arranged on a bakery display"
+            />
+            <figcaption class="hero-overlay">
+              <span class="hero-badge">Fresh from Ovenly</span>
+              <h2>Handcrafted daily for cozy mornings and sweet celebrations.</h2>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
       <section class="featured" data-reveal>
         <div class="container">
           <h2>Best Sellers</h2>
-          <div class="card-grid">
-            <article class="feature-card">
-              <div class="image-chip">Bread</div>
-              <h3>Rustic Sourdough</h3>
-              <p>Crisp crust, airy crumb, naturally fermented for full flavor.</p>
-              <span>$6.50</span>
-            </article>
-            <article class="feature-card">
-              <div class="image-chip">Cake</div>
-              <h3>Chocolate Velvet Slice</h3>
-              <p>Rich cocoa sponge layered with silky cream and ganache.</p>
-              <span>$5.00</span>
-            </article>
-            <article class="feature-card">
-              <div class="image-chip">Pastry</div>
-              <h3>Honey Butter Danish</h3>
-              <p>Flaky laminated dough with honey glaze and whipped butter.</p>
-              <span>$4.25</span>
-            </article>
+          <div class="card-grid" id="best-seller-grid" aria-live="polite">
+            <p class="best-seller-message">Loading best sellers...</p>
           </div>
         </div>
       </section>

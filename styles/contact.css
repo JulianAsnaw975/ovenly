@@ -39,26 +39,19 @@
   color: var(--muted);
 }
 
-.map-placeholder {
+.map-embed {
   margin-top: 16px;
   min-height: 180px;
+  overflow: hidden;
   border-radius: 12px;
-  display: grid;
-  place-items: center;
-  text-align: center;
-  color: var(--dark);
-  font-weight: 500;
-  background:
-    linear-gradient(
-      160deg,
-      rgba(232, 176, 125, 0.35),
-      rgba(245, 230, 211, 0.7)
-    ),
-    repeating-linear-gradient(
-      45deg,
-      rgba(201, 122, 64, 0.12) 0 8px,
-      transparent 8px 16px
-    );
+  border: 1px solid rgba(201, 122, 64, 0.25);
+}
+
+.map-embed iframe {
+  width: 100%;
+  min-height: 260px;
+  border: 0;
+  display: block;
 }
 
 .contact-form {

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ovenly | Cart</title>
+    <meta
+      name="description"
+      content="Review selected bakery items, update quantities, and continue to checkout."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/global.css" />
+    <link rel="stylesheet" href="styles/cart.css" />
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/cart.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="index.html" aria-label="Ovenly home">
+          <span class="logo-mark">OV</span>
+          <span class="logo-text">Ovenly</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          Menu
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="menu.html">Menu</a>
+          <a href="contact.html">Contact</a>
+          <a
+            class="cart-link active"
+            href="cart.html"
+            aria-label="View shopping cart"
+          >
+            <span class="cart-icon" aria-hidden="true">🛒</span>
+            <span>Cart</span>
+            <span class="cart-count js-cart-count">0</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="cart-hero" data-reveal>
+        <div class="container">
+          <p class="eyebrow">Shopping Cart</p>
+          <h1>Review your selected bakery favorites.</h1>
+          <p>Update quantities, remove items, and continue when you are ready.</p>
+        </div>
+      </section>
+
+      <section class="cart-section" data-reveal>
+        <div class="container cart-layout">
+          <div class="cart-items" id="cart-items" aria-live="polite"></div>
+
+          <aside class="cart-summary">
+            <h2>Order Summary</h2>
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <strong id="cart-subtotal">$0.00</strong>
+            </div>
+            <div class="summary-row summary-total">
+              <span>Total</span>
+              <strong id="cart-total">$0.00</strong>
+            </div>
+            <button class="btn btn-primary checkout-btn" id="checkout-btn" type="button">
+              Checkout
+            </button>
+            <p class="checkout-note" id="checkout-note" aria-live="polite"></p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p>Ovenly Bakery</p>
+        <p>Open daily 07:00 - 20:00</p>
+        <p>&copy; <span class="js-year"></span> Ovenly. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

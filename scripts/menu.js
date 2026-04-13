@@ -1,12 +1,14 @@
+const CART_STORAGE_KEY = 'ovenly-cart';
+
 const filterButtons = document.querySelectorAll('.filter-btn');
 const productGrid = document.querySelector('#product-grid');
-const modalRoot = document.querySelector('#product-modal');
-const modalTitle = document.querySelector('#modal-title');
-const modalPrice = document.querySelector('#modal-price');
-const modalDescription = document.querySelector('#modal-description');
-const closeModalButton = document.querySelector('.close-modal');
 
 let currentFilter = 'all';
+
+function parsePrice(priceText) {
+  const parsed = Number.parseFloat(String(priceText || '').replace(/[^\d.]/g, ''));
+  return Number.isFinite(parsed) ? parsed : 0;
+}
 
 function getCategoryLabel(category) {
   if (category === 'bread') {
@@ -24,21 +26,51 @@ function getCategoryLabel(category) {
   return 'Product';
 }
 
+function getCart() {
+  try {
+    const cart = JSON.parse(localStorage.getItem(CART_STORAGE_KEY) || '[]');
+    return Array.isArray(cart) ? cart : [];
+  } catch (error) {
+    return [];
+  }
+}
+
+function saveCart(cart) {
+  localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cart));
+  window.dispatchEvent(new Event('cart-updated'));
+}
+
+function addToCart(product) {
+  const cart = getCart();
+  const existingItem = cart.find((item) => item.id === product.id);
+
+  if (existingItem) {
+    existingItem.quantity += 1;
+  } else {
+    cart.push({
+      id: product.id,
+      name: product.name,
+      category: product.category,
+      imageUrl: product.imageUrl,
+      unitPrice: parsePrice(product.price),
+      priceLabel: product.price,
+      quantity: 1,
+    });
+  }
+
+  saveCart(cart);
+}
+
 function buildProductCard(product) {
   return `
-    <article
-      class="product-card"
-      data-id="${product.id}"
-      data-category="${product.category}"
-      data-name="${product.name}"
-      data-price="${product.price}"
-      data-description="${product.description}"
-    >
+    <article class="product-card" data-category="${product.category}">
       <img src="${product.imageUrl}" alt="${product.name}" class="product-image" />
+      <p class="product-category">${getCategoryLabel(product.category)}</p>
       <h3>${product.name}</h3>
       <p>${product.shortDescription}</p>
       <div class="product-bottom">
-        <span>${product.price}</span><button type="button">View Detail</button>
+        <span>${product.price}</span>
+        <button type="button" class="add-to-cart-btn" data-id="${product.id}">Add to Cart</button>
       </div>
     </article>
   `;
@@ -78,9 +110,41 @@ async function renderMenuFromJson() {
     }
 
     productGrid.innerHTML = products.map((product) => buildProductCard(product)).join('');
+
+    productGrid.addEventListener('click', (event) => {
+      const target = event.target;
+
+      if (!(target instanceof Element)) {
+        return;
+      }
+
+      const addButton = target.closest('.add-to-cart-btn');
+
+      if (!addButton) {
+        return;
+      }
+
+      const product = products.find((item) => item.id === addButton.dataset.id);
+
+      if (!product) {
+        return;
+      }
+
+      addToCart(product);
+
+      const originalText = addButton.textContent;
+      addButton.textContent = 'Added';
+      addButton.disabled = true;
+      window.setTimeout(() => {
+        addButton.textContent = originalText;
+        addButton.disabled = false;
+      }, 700);
+    });
+
     applyFilter();
   } catch (error) {
-    productGrid.innerHTML = '<p class="menu-message">Unable to load menu right now. Please try again later.</p>';
+    productGrid.innerHTML =
+      '<p class="menu-message">Unable to load menu right now. Please try again later.</p>';
   }
 }
 
@@ -93,56 +157,6 @@ if (filterButtons.length > 0) {
       button.classList.add('active');
       applyFilter();
     });
-  });
-}
-
-if (productGrid) {
-  productGrid.addEventListener('click', (event) => {
-    const target = event.target;
-
-    if (!(target instanceof Element)) {
-      return;
-    }
-
-    const detailButton = target.closest('button');
-
-    if (!detailButton) {
-      return;
-    }
-
-    const card = detailButton.closest('.product-card');
-
-    if (!card || !modalRoot || !modalTitle || !modalPrice || !modalDescription) {
-      return;
-    }
-
-    modalTitle.textContent = card.dataset.name || 'Menu Item';
-    modalPrice.textContent = card.dataset.price || '';
-    modalDescription.textContent =
-      card.dataset.description || 'No description available.';
-    modalRoot.classList.add('open');
-    modalRoot.setAttribute('aria-hidden', 'false');
-  });
-}
-
-if (modalRoot && closeModalButton) {
-  closeModalButton.addEventListener('click', () => {
-    modalRoot.classList.remove('open');
-    modalRoot.setAttribute('aria-hidden', 'true');
-  });
-
-  modalRoot.addEventListener('click', (event) => {
-    if (event.target === modalRoot) {
-      modalRoot.classList.remove('open');
-      modalRoot.setAttribute('aria-hidden', 'true');
-    }
-  });
-
-  document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape') {
-      modalRoot.classList.remove('open');
-      modalRoot.setAttribute('aria-hidden', 'true');
-    }
   });
 }
 

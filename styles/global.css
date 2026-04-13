@@ -20,6 +20,9 @@ html {
 
 body {
   margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
   color: var(--dark);
   font-family: 'Poppins', sans-serif;
   background:
@@ -34,6 +37,10 @@ body {
       transparent 22%
     ),
     linear-gradient(180deg, #fffefc 0%, #fff8ef 45%, #fffdf8 100%);
+}
+
+main {
+  flex: 1;
 }
 
 h1,
@@ -111,7 +118,28 @@ a {
   border-radius: 999px;
   color: var(--muted);
   font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   transition: all 240ms ease;
+}
+
+.cart-icon {
+  font-size: 0.95rem;
+  line-height: 1;
+}
+
+.cart-count {
+  min-width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: rgba(201, 122, 64, 0.18);
+  color: var(--dark);
+  display: inline-grid;
+  place-items: center;
+  padding: 0 5px;
+  font-size: 0.72rem;
+  font-weight: 600;
 }
 
 .site-nav a:hover,

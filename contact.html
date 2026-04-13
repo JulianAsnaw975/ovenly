@@ -38,6 +38,11 @@
           <a href="about.html">About</a>
           <a href="menu.html">Menu</a>
           <a class="active" href="contact.html">Contact</a>
+          <a class="cart-link" href="cart.html" aria-label="View shopping cart">
+            <span class="cart-icon" aria-hidden="true">🛒</span>
+            <span>Cart</span>
+            <span class="cart-count js-cart-count">0</span>
+          </a>
         </nav>
       </div>
     </header>
@@ -60,14 +65,19 @@
             <h2>Visit Ovenly</h2>
             <ul>
               <li>
-                <strong>Address:</strong> Jl. Bakery Avenue No. 17, Tangerang
+                <strong>Address:</strong> 17 Bakery Avenue, Gion District, Kyoto 605-0074, Japan
               </li>
               <li><strong>Phone:</strong> +62 812-3456-7890</li>
               <li><strong>Email:</strong> hello@ovenlybakery.com</li>
               <li><strong>Hours:</strong> Daily, 07:00 - 20:00</li>
             </ul>
-            <div class="map-placeholder" aria-label="Map placeholder">
-              Bakery Location Map
+            <div class="map-embed" aria-label="Bakery location map">
+              <iframe
+                title="Ovenly bakery location in Kyoto"
+                src="https://www.google.com/maps?q=bakery+shop+in+kyoto+japan&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
             </div>
           </article>
 
