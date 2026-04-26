@@ -4,6 +4,7 @@ const cartItemsRoot = document.querySelector('#cart-items');
 const subtotalNode = document.querySelector('#cart-subtotal');
 const totalNode = document.querySelector('#cart-total');
 const checkoutButton = document.querySelector('#checkout-btn');
+const clearCartButton = document.querySelector('#clear-cart-btn');
 const checkoutNote = document.querySelector('#checkout-note');
 
 function formatCurrency(value) {
@@ -68,6 +69,11 @@ function renderCart() {
     subtotalNode.textContent = '$0.00';
     totalNode.textContent = '$0.00';
     checkoutButton.disabled = true;
+
+    if (clearCartButton) {
+      clearCartButton.hidden = true;
+    }
+
     return;
   }
 
@@ -77,6 +83,10 @@ function renderCart() {
   subtotalNode.textContent = formatCurrency(totals.subtotal);
   totalNode.textContent = formatCurrency(totals.total);
   checkoutButton.disabled = false;
+
+  if (clearCartButton) {
+    clearCartButton.hidden = false;
+  }
 }
 
 if (cartItemsRoot) {
@@ -135,6 +145,14 @@ if (checkoutButton && checkoutNote) {
     }
 
     checkoutNote.textContent = 'Checkout is demo-only for this static project.';
+  });
+}
+
+if (clearCartButton && checkoutNote) {
+  clearCartButton.addEventListener('click', () => {
+    saveCart([]);
+    checkoutNote.textContent = 'Your cart has been cleared.';
+    renderCart();
   });
 }
 

@@ -143,6 +143,27 @@
   margin-top: 16px;
 }
 
+.clear-cart-btn {
+  width: 100%;
+  margin-top: 10px;
+  min-height: 42px;
+  border-radius: 12px;
+  border: 1px solid rgba(140, 62, 31, 0.28);
+  background: #fff4ec;
+  color: #8c3e1f;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    box-shadow 220ms ease,
+    background 220ms ease;
+}
+
+.clear-cart-btn:hover {
+  background: #ffeade;
+  box-shadow: 0 8px 18px rgba(140, 62, 31, 0.14);
+}
+
 .checkout-note {
   margin-top: 10px;
   min-height: 22px;

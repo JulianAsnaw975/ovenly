@@ -83,16 +83,83 @@
 
           <form class="contact-form" id="contact-form" novalidate>
             <h2>Send a Message</h2>
+            <p class="form-intro">
+              Need a custom order like a birthday cake, wedding dessert table,
+              or event pastry box? Tell us your preferred date, theme, and
+              serving size. Our team will contact you to confirm availability.
+            </p>
+
+            <div class="form-callout" role="note" aria-label="Custom order help">
+              <p>For faster custom order support, include:</p>
+              <ul>
+                <li>Event date and pickup time</li>
+                <li>Estimated number of servings</li>
+                <li>Flavor preference and decoration idea</li>
+              </ul>
+            </div>
+
             <label for="name">Name</label>
-            <input id="name" name="name" type="text" required />
+            <input id="name" name="name" type="text" placeholder="Your full name" required />
 
             <label for="email">Email</label>
-            <input id="email" name="email" type="email" required />
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+            <fieldset class="request-type-group">
+              <legend>Request Type</legend>
+              <div class="request-type-options">
+                <label class="request-type-option" for="request-type-custom-cake">
+                  <input
+                    id="request-type-custom-cake"
+                    name="requestType"
+                    type="radio"
+                    value="custom-cake"
+                    required
+                  />
+                  <span>Custom Cake</span>
+                </label>
+                <label class="request-type-option" for="request-type-dessert-table">
+                  <input
+                    id="request-type-dessert-table"
+                    name="requestType"
+                    type="radio"
+                    value="dessert-table"
+                  />
+                  <span>Dessert Table</span>
+                </label>
+                <label class="request-type-option" for="request-type-bulk-pastry">
+                  <input
+                    id="request-type-bulk-pastry"
+                    name="requestType"
+                    type="radio"
+                    value="bulk-pastry"
+                  />
+                  <span>Bulk Pastry Order</span>
+                </label>
+                <label class="request-type-option" for="request-type-general">
+                  <input
+                    id="request-type-general"
+                    name="requestType"
+                    type="radio"
+                    value="general"
+                  />
+                  <span>General Inquiry</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <label for="event-date">Preferred Event / Pickup Date</label>
+            <input id="event-date" name="eventDate" type="date" />
 
             <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" required></textarea>
+            <textarea
+              id="message"
+              name="message"
+              rows="6"
+              placeholder="Example: Birthday cake for 20 people on May 28, vanilla sponge, less sweet buttercream, pastel floral design."
+              required
+            ></textarea>
 
-            <button class="btn btn-primary" type="submit">Submit</button>
+            <button class="btn btn-primary" type="submit">Send Message</button>
             <p class="form-status" id="form-status" aria-live="polite"></p>
           </form>
         </div>

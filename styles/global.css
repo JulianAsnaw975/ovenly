@@ -182,19 +182,14 @@ main section {
   border: 1px solid transparent;
   font-weight: 600;
   transition:
-    transform 220ms ease,
     box-shadow 220ms ease,
     background 220ms ease;
-}
-
-.btn:hover {
-  transform: translateY(-1px);
 }
 
 .btn-primary {
   background: linear-gradient(135deg, var(--primary), #d68d52);
   color: var(--neutral);
-  box-shadow: 0 10px 20px rgba(201, 122, 64, 0.3);
+  box-shadow: none;
 }
 
 .btn-secondary {
